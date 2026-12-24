@@ -2,7 +2,7 @@
 import sys, re, pathlib
 SITE, PREVIEW = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 HERE = pathlib.Path(__file__).parent
-MAIL = "coach@hamrahpartners.com"
+MAIL = "hello@hamrahpartners.com"
 def art(kind):
     people = '<g fill="#FFD25E"><circle cx="{a}" cy="{y}" r="17"/><path d="M{a0} {b}V{t}a15 15 0 0 1 30 0V{b}Z"/><circle cx="{c}" cy="{y}" r="17"/><path d="M{c0} {b}V{t}a15 15 0 0 1 30 0V{b}Z"/></g>'
     def pair(x, base): return f'<path d="M{x} {base-48}h54v22h-54Z" fill="#FFE9DC"/>' + people.format(a=x, a0=x-15, c=x+54, c0=x+39, y=base-107, t=base-70, b=base)
