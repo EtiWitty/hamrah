@@ -67,3 +67,11 @@ footer nav a:hover{text-decoration:underline}
 .hero .eyebrow{max-width:none}
 @media(max-width:719px){.open .eyebrow::after{display:none}}
 @media(max-width:640px){.even{row-gap:64px}}
+.pillars .split{align-items:start;padding-block:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.pillars .split:first-child{padding-top:0;border:0}
+.pillars .split:last-child{padding-bottom:0}
+.pillars .split>div>p:first-child{margin-top:8px}
+.pillars ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.pillars .more{margin-top:24px}
+@media(max-width:640px){.pillars ul{grid-template-columns:minmax(0,1fr)}.pillars .split{gap:16px}}
+@media(min-width:1140px){.tagline{max-width:15.5em}}
