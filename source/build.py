@@ -16,7 +16,7 @@ def art(kind):
 PAGES = [
  dict(slug="index", label="Human development, leadership and career readiness", nav="Home", title="Hamrah Partners | Human development and career readiness",
   desc="Hamrah Partners works with universities and organizations to develop the confidence, capabilities and leadership skills people need in a changing world of work.",
-  h1="Behind every career is a person. We start there.", line="Bridging education and the world of work.", lead="We partner with universities and organizations to develop the confidence, capabilities and leadership skills people need in a changing world of work. Our first program helps students see what they bring, say it clearly and act on it.",
+  h1="Turning capable students into confident professionals.", line="Bridging education and the world of work.", lead="We partner with universities and organizations to develop the confidence, capabilities and leadership skills people need in a changing world of work. Our first program helps students see what they bring, say it clearly and act on it.",
   buttons=True,
   main='''<section class="wrap block split proof intro-split"><h2>The space between a degree and a career</h2><div><p>Students can know a great deal and still struggle to explain it. They can be capable and not feel it. They can have a goal and not know the first step. Our coaching works in that space, alongside the career services you already offer.</p></div></section>
   <section class="wrap block"><h2>Who we help</h2><div class="three">
@@ -120,7 +120,7 @@ for p in PAGES:
 <meta property="og:image" content="https://hamrahpartners.com/img/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Hamrah Partners: Behind every career is a person. We start there.">
+<meta property="og:image:alt" content="Hamrah Partners: Turning capable students into confident professionals.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#3A1B2E">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
