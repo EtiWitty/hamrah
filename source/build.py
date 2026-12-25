@@ -30,15 +30,17 @@ PAGES = [
       <li><h3>Coach</h3><p>Students meet with a coach in groups and one to one.</p></li>
       <li><h3>Review</h3><p>We share what we learned and adjust the program with you.</p></li>
     </ol><a class="more" href="how-it-works.html">Read about each step</a></section>
+  <section class="wrap block split proof"><h2>For individuals</h2><div><p>Not coming through a school? Students and recent graduates can take the same 90-day program one to one: six coaching sessions on confidence and direction, then four career strategy sessions on the job search. It starts with a free <span class="keep">15-minute</span> call.</p><a class="button dark" href="contact.html">Ask for a free intro call</a></div></section>
   <section class="wrap block split proof"><h2>Built on real university experience</h2><div><p>Before founding Hamrah Partners, Atiyeh worked with Carnegie Mellon University students as a career consultant, from July to December 2026. That hands-on work shaped the approach Hamrah brings to universities today.</p><a class="more" href="about.html">Meet Atiyeh</a></div></section>'''),
  dict(slug="who-we-help", label="Who we help", nav="Who we help", title="Who we help | Hamrah Partners",
-  desc="Coaching for students in graduate and technology programs, university career centers, bootcamps and institutes.",
+  desc="Coaching for students in graduate and technology programs, university career centers, bootcamps and institutes, and for individuals.",
   h1="Coaching that fits your school.", lead="Every program has its own students, pace and goals. We start from yours.",
   main=f'''<section class="wrap block rows">
     <article><div class="panel peach">{art("bootcamp")}</div><div><h2>Graduate and technology programs</h2><p>Your students have the technical skills. We help them explain their work, find their place on a team and grow into leaders.</p><ul><li>Practice telling their own story to employers</li><li>U.S. workplace culture, especially for international students</li><li>A clear direction and goals</li></ul></div></article>
     <article><div class="panel">{art("university")}</div><div><h2>University career centers</h2><p>Your advisors know their students well, but there are only so many hours in a week. We add coaching time beside them, so students arrive ready to use what you offer.</p><ul><li>Works alongside your advisors, not in place of them</li><li>One-to-one time for students who need it</li><li>Planned around your academic calendar</li></ul></div></article>
     <article><div class="panel">{art("institute")}</div><div><h2>Bootcamps and institutes</h2><p>Your students may be moving fast, changing fields or starting over in a new place. We shape the same program around who they are and what you want for them.</p><ul><li>Support that continues into the job search</li><li>Can start small, with one group</li><li>Adjusted with you as we learn</li></ul></div></article>
-  </section>'''),
+  </section>
+  <section class="name"><div class="wrap split"><h2>For individuals</h2><div><p>If you are a student or a recent graduate, you can take the 90-day program on your own. You meet with a coach one to one, at every session, and work on your own goals. It starts with a free <span class="keep">15-minute</span> call.</p><a class="button dark" href="contact.html">Ask for a free intro call</a></div></div></section>'''),
  dict(slug="how-it-works", label="How it works", nav="How it works", title="How it works | Hamrah Partners",
   desc="How a Hamrah coaching program runs: plan, coach and review.",
   h1="Plan, coach, review.", lead="Three simple steps, taken together with your team.",
@@ -49,7 +51,7 @@ PAGES = [
     </ol></section>
   <section class="name"><div class="wrap two"><div><h2>In a group</h2><p>Students practice together, hear how others are doing it and find out they are not the only one with doubts.</p></div><div><h2>One to one</h2><p>A private conversation about one student’s goals, questions and next step.</p></div></div></section>
   <section class="wrap block split proof intro-split"><h2>The person first, then the job search</h2><div><p>A strong resume starts with knowing what you want to say. That is why six sessions on identity, confidence and direction come before four on the job search.</p></div></section>
-  <section class="wrap block program"><h2>A 90-day program</h2><p class="intro">Workshops teach the basics, but one size doesn’t fit every student. Our program has ten coaching sessions in two parts, and each session builds on the last. It opens with a 15-minute conversation about the student’s goals.</p>
+  <section class="wrap block program"><h2>A 90-day program</h2><p class="intro">Workshops teach the basics, but one size doesn’t fit every student. Our program has ten coaching sessions in two parts, and each session builds on the last. It opens with a free <span class="keep">15-minute</span> call about the student’s goals. Schools can offer it to a group of students, and individuals can take it one to one.</p>
     <div class="phases">
       <div class="phase"><p class="role">First six weeks, one session a week</p><h3>Know yourself</h3><ul><li>Strengths, hopes and professional identity</li><li>The beliefs that hold a student back</li><li>Confidence, and saying what you bring</li><li>U.S. workplace culture, especially for international students</li><li>A clear direction and goals</li></ul></div>
       <div class="phase"><p class="role">Then four more sessions</p><h3>Take it to the job market</h3><ul><li>Resume and LinkedIn profile</li><li>Personal brand and online presence</li><li>A focused job search plan</li><li>Alumni, relationships and referrals</li><li>Choosing a few useful tools, including AI</li><li>A simple way to track applications</li></ul></div>
@@ -66,11 +68,11 @@ PAGES = [
       <div class="card"><h3>One step at a time</h3><p>A clear next step is worth more than a perfect plan.</p></div>
     </div></section>'''),
  dict(slug="contact", label="Contact", nav="Talk with us", title="Contact | Hamrah Partners",
-  desc="Talk with Hamrah Partners about career coaching for your students.",
-  h1="Let’s talk about your program.", lead="Tell us about your goals and what your students need next.",
-  main=f'''<section class="wrap block split even"><div><h2>Write to us</h2><p>Email is the best way to start.</p><a class="button dark" href="mailto:{MAIL}?subject=Career%20coaching%20for%20our%20students">{MAIL}</a></div>
-    <div><h2>It helps to include</h2><ul><li>Your school or program</li><li>Who your students are, and roughly how many</li><li>What you would like to be different for them</li><li>When you hope to start</li></ul></div></section>
-  <section class="name"><div class="wrap"><h2>What happens next</h2><p class="plain">We’ll set up a first conversation to hear about your students. If it feels like a good fit, we’ll suggest a simple plan for you to look at.</p></div></section>'''),
+  desc="Talk with Hamrah Partners about coaching for your students, or for yourself.",
+  h1="Let’s talk about what’s next.", lead="Write to us about your students, or about your own next step. Email is the best way to start.",
+  main=f'''<section class="wrap block split even"><div><h2>For schools</h2><p>It helps to include:</p><ul><li>Your school or program</li><li>Who your students are, and roughly how many</li><li>What you would like to be different for them</li><li>When you hope to start</li></ul><a class="button dark" href="mailto:{MAIL}?subject=Coaching%20for%20our%20students">{MAIL}</a></div>
+    <div><h2>For individuals</h2><p>Ask for a free <span class="keep">15-minute</span> intro call. It helps to include:</p><ul><li>What you are studying, or when you graduated</li><li>The kind of work you hope to do</li><li>What feels hardest right now</li><li>A few times that suit you</li></ul><a class="button dark" href="mailto:{MAIL}?subject=Free%20intro%20call">{MAIL}</a></div></section>
+  <section class="name"><div class="wrap"><h2>What happens next</h2><p class="plain">We’ll set up a first conversation to hear about your goals. If it feels like a good fit, we’ll suggest a simple plan for you to look at.</p></div></section>'''),
 ]
 def header(cur):
     links = "".join(f'<a class="link" href="{p["slug"]}.html"{" aria-current=page" if p["slug"]==cur else ""}>{p["nav"]}</a>' for p in PAGES[1:4])
@@ -78,7 +80,7 @@ def header(cur):
   <nav aria-label="Main">{links}</nav><a class="button light" href="contact.html"{" aria-current=page" if cur=="contact" else ""}>Contact</a></header>'''
 START = '<a class="button light" href="contact.html">Start a conversation<svg class="arrow" viewBox="0 0 18 14" aria-hidden="true"><path d="M1 7H17M11 1L17 7L11 13"/></svg></a>'
 def eyebrow(t): return f'<p class="eyebrow">{t}</p>'
-CTA = f'''<section class="contact"><img class="ribbons" src="img/companions.svg" alt="Two people walking up a path together, one wearing a graduation cap" width="1336" height="290"><div class="wrap">{eyebrow("Get in touch")}<h2>Let’s talk about your program.</h2><p class="lead">Tell us about your goals and what your students need next.</p>{START}</div></section>'''
+CTA = f'''<section class="contact"><img class="ribbons" src="img/companions.svg" alt="Two people walking up a path together, one wearing a graduation cap" width="1336" height="290"><div class="wrap">{eyebrow("Get in touch")}<h2>Let’s talk about your program.</h2><p class="lead">Tell us about your goals and what comes next, for your students or for you.</p>{START}</div></section>'''
 FOOT = f'''<footer><div class="wrap"><img class="logo" src="img/logo-on-dark.svg" alt="Hamrah Partners" width="240" height="58">
   <nav aria-label="Footer">{"".join(f'<a href="{p["slug"]}.html">{"Contact" if p["slug"]=="contact" else p["nav"]}</a>' for p in PAGES)}</nav>
   <div><p class="tagline">Bridging education and the world of work.</p><p class="small">© 2026 Hamrah Partners</p></div></div></footer>'''

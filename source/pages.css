@@ -66,3 +66,4 @@ footer nav a:hover{text-decoration:underline}
 .proof.intro-split{padding-block:clamp(60px,8vw,104px) 0}
 .hero .eyebrow{max-width:none}
 @media(max-width:719px){.open .eyebrow::after{display:none}}
+@media(max-width:640px){.even{row-gap:64px}}
