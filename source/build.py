@@ -14,14 +14,15 @@ def art(kind):
     return f'<svg class="art" viewBox="0 0 480 320" aria-hidden="true">{scene}</svg>'
 
 PAGES = [
- dict(slug="index", label="Career coaching", nav="Home", title="Hamrah Partners | Career coaching for students",
-  desc="Hamrah Partners works with universities and educational institutions on career readiness, human capabilities and leadership skills.",
-  h1="Behind every career is a person. We start there.", line="Bridging education and the world of work.", lead="We partner with universities and educational institutions to develop the human capabilities, career readiness, and leadership skills that prepare people for what’s next.",
+ dict(slug="index", label="Human development, leadership and career readiness", nav="Home", title="Hamrah Partners | Human development and career readiness",
+  desc="Hamrah Partners works with universities and organizations to develop the confidence, capabilities and leadership skills people need in a changing world of work.",
+  h1="Behind every career is a person. We start there.", line="Bridging education and the world of work.", lead="We partner with universities and organizations to develop the confidence, capabilities and leadership skills people need in a changing world of work. Our first program helps students see what they bring, say it clearly and act on it.",
   buttons=True,
-  main='''<section class="wrap block"><h2>Who we help</h2><div class="three">
-      <div class="card"><h3>Universities</h3><p>Career coaching that works alongside your advisors, so more students get <span class="keep">one-to-one</span> time.</p></div>
-      <div class="card"><h3>Bootcamps</h3><p>Support through the job search, when graduates need structure and confidence most.</p></div>
-      <div class="card"><h3>Institutes</h3><p>A coaching program shaped around your students, your calendar and your goals.</p></div>
+  main='''<section class="wrap block split proof intro-split"><h2>The space between a degree and a career</h2><div><p>Students can know a great deal and still struggle to explain it. They can be capable and not feel it. They can have a goal and not know the first step. Our coaching works in that space, alongside the career services you already offer.</p></div></section>
+  <section class="wrap block"><h2>Who we help</h2><div class="three">
+      <div class="card"><h3>Graduate and technology programs</h3><p>Help for technically strong students to communicate, lead and find direction.</p></div>
+      <div class="card"><h3>University career centers</h3><p>More coaching time beside your advisors, so students arrive ready to use what you offer.</p></div>
+      <div class="card"><h3>Bootcamps and institutes</h3><p>The same program, shaped around your students and your calendar.</p></div>
     </div><a class="more" href="who-we-help.html">See how we work with your kind of school</a></section>
   <section class="name"><div class="wrap"><p class="statement">Hamrah means companion: someone who walks the path with you.</p></div></section>
   <section class="wrap block"><h2>How it works</h2><ol class="three steps">
@@ -31,12 +32,12 @@ PAGES = [
     </ol><a class="more" href="how-it-works.html">Read about each step</a></section>
   <section class="wrap block split proof"><h2>Built on real university experience</h2><div><p>Before founding Hamrah Partners, Atiyeh worked with Carnegie Mellon University students as a career consultant, from July to December 2026. That hands-on work shaped the approach Hamrah brings to universities today.</p><a class="more" href="about.html">Meet Atiyeh</a></div></section>'''),
  dict(slug="who-we-help", label="Who we help", nav="Who we help", title="Who we help | Hamrah Partners",
-  desc="Career coaching for students at universities, bootcamps and institutes.",
+  desc="Coaching for students in graduate and technology programs, university career centers, bootcamps and institutes.",
   h1="Coaching that fits your school.", lead="Every program has its own students, pace and goals. We start from yours.",
   main=f'''<section class="wrap block rows">
-    <article><div class="panel">{art("university")}</div><div><h2>Universities</h2><p>Advisors know their students well, but there are only so many hours in a week. We add coaching time beside your career team, so more students can talk through what comes next.</p><ul><li>Works alongside your advisors, not in place of them</li><li>One-to-one time for students who need it</li><li>Planned around your academic calendar</li></ul></div></article>
-    <article><div class="panel peach">{art("bootcamp")}</div><div><h2>Bootcamps</h2><p>A bootcamp moves fast, and then the job search begins. We help graduates keep their structure and their confidence once the daily classes end.</p><ul><li>Support that continues into the job search</li><li>Practice telling their own story to employers</li><li>A group to keep going with</li></ul></div></article>
-    <article><div class="panel">{art("institute")}</div><div><h2>Institutes</h2><p>Your students may be changing fields, returning to study or starting over in a new place. We shape a coaching program around who they are and what you want for them.</p><ul><li>Built around your students and your goals</li><li>Can start small, with one group</li><li>Adjusted with you as we learn</li></ul></div></article>
+    <article><div class="panel peach">{art("bootcamp")}</div><div><h2>Graduate and technology programs</h2><p>Your students have the technical skills. We help them explain their work, find their place on a team and grow into leaders.</p><ul><li>Practice telling their own story to employers</li><li>U.S. workplace culture, especially for international students</li><li>A clear direction and goals</li></ul></div></article>
+    <article><div class="panel">{art("university")}</div><div><h2>University career centers</h2><p>Your advisors know their students well, but there are only so many hours in a week. We add coaching time beside them, so students arrive ready to use what you offer.</p><ul><li>Works alongside your advisors, not in place of them</li><li>One-to-one time for students who need it</li><li>Planned around your academic calendar</li></ul></div></article>
+    <article><div class="panel">{art("institute")}</div><div><h2>Bootcamps and institutes</h2><p>Your students may be moving fast, changing fields or starting over in a new place. We shape the same program around who they are and what you want for them.</p><ul><li>Support that continues into the job search</li><li>Can start small, with one group</li><li>Adjusted with you as we learn</li></ul></div></article>
   </section>'''),
  dict(slug="how-it-works", label="How it works", nav="How it works", title="How it works | Hamrah Partners",
   desc="How a Hamrah coaching program runs: plan, coach and review.",
@@ -47,6 +48,7 @@ PAGES = [
       <li><div><h2>Review</h2><p>We share what we learned with your team, while keeping what students tell their coach private. Then we decide with you what to change and what to do next.</p></div></li>
     </ol></section>
   <section class="name"><div class="wrap two"><div><h2>In a group</h2><p>Students practice together, hear how others are doing it and find out they are not the only one with doubts.</p></div><div><h2>One to one</h2><p>A private conversation about one student’s goals, questions and next step.</p></div></div></section>
+  <section class="wrap block split proof intro-split"><h2>The person first, then the job search</h2><div><p>A strong resume starts with knowing what you want to say. That is why six sessions on identity, confidence and direction come before four on the job search.</p></div></section>
   <section class="wrap block program"><h2>A 90-day program</h2><p class="intro">Workshops teach the basics, but one size doesn’t fit every student. Our program has ten coaching sessions in two parts, and each session builds on the last. It opens with a 15-minute conversation about the student’s goals.</p>
     <div class="phases">
       <div class="phase"><p class="role">First six weeks, one session a week</p><h3>Know yourself</h3><ul><li>Strengths, hopes and professional identity</li><li>The beliefs that hold a student back</li><li>Confidence, and saying what you bring</li><li>U.S. workplace culture, especially for international students</li><li>A clear direction and goals</li></ul></div>
@@ -142,7 +144,7 @@ PREVIEW.write_text(f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hamrah Partners website</title>
-<meta name="claude:search" content="Website preview for Hamrah Partners, a career coaching business for universities, bootcamps and institutes. Five pages: home, who we help, how it works, about and contact, with a photo and bio of the founder on the about page. White serif headlines on a berry and coral gradient with flowing ribbons and a gold and a cream figure joining hands, then cream and peach sections.">
+<meta name="claude:search" content="Website preview for Hamrah Partners, a human development and career readiness firm for universities, bootcamps and institutes. Five pages: home, who we help, how it works, about and contact, with a photo and bio of the founder on the about page. White serif headlines on a berry and coral gradient with flowing ribbons and a gold and a cream figure joining hands, then cream and peach sections.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>

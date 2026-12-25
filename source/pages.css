@@ -63,3 +63,6 @@ footer nav a:hover{text-decoration:underline}
 @media(max-width:760px){.portrait{max-width:340px}}
 .proof{align-items:start;padding-top:0}
 .split.proof p{margin-top:8px}
+.proof.intro-split{padding-block:clamp(60px,8vw,104px) 0}
+.hero .eyebrow{max-width:none}
+@media(max-width:719px){.open .eyebrow::after{display:none}}
