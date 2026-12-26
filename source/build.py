@@ -1,5 +1,5 @@
 """Builds the Hamrah site: python3 build.py <site folder> <preview html file>. The site folder already holds img/ and fonts/."""
-import sys, re, pathlib
+import sys, re, json, pathlib
 SITE, PREVIEW = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])
 HERE = pathlib.Path(__file__).parent
 MAIL = "hello@hamrahpartners.com"
@@ -14,8 +14,8 @@ def art(kind):
     return f'<svg class="art" viewBox="0 0 480 320" aria-hidden="true">{scene}</svg>'
 
 PAGES = [
- dict(slug="index", label="Human development, leadership and career readiness", nav="Home", title="Hamrah Partners | Human development and career readiness",
-  desc="Hamrah Partners works with universities and organizations to develop the confidence, capabilities and leadership skills people need in a changing world of work.",
+ dict(slug="index", label="Human development, leadership and career readiness", nav="Home", title="Hamrah Partners | Career readiness and leadership coaching",
+  desc="Hamrah Partners helps universities turn capable students into confident professionals, with career readiness coaching in groups and one to one.",
   h1="Turning capable students into confident professionals.", line="Bridging education and the world of work.", lead="We partner with universities and organizations to develop the confidence, capabilities and leadership skills people need in a changing world of work. Our first program helps students see what they bring, say it clearly and act on it.",
   buttons=True,
   main='''<section class="wrap block split proof intro-split"><h2>The space between a degree and a career</h2><div><p>Students can know a great deal and still struggle to explain it. They can be capable and not feel it. They can have a goal and not know the first step. Our coaching works in that space, alongside the career services you already offer.</p></div></section>
@@ -32,8 +32,8 @@ PAGES = [
     </ol><a class="more" href="how-it-works.html">Read about each step</a></section>
   <section class="wrap block split proof"><h2>For individuals</h2><div><p>Not coming through a school? Students and recent graduates can take the same 90-day program one to one: six coaching sessions on confidence and direction, then four career strategy sessions on the job search. It starts with a free <span class="keep">15-minute</span> call.</p><a class="button dark" href="contact.html">Ask for a free intro call</a></div></section>
   <section class="wrap block split proof"><h2>Built on real university experience</h2><div><p>Before founding Hamrah Partners, Atiyeh worked with Carnegie Mellon University students as a career consultant, from July to December 2026. That hands-on work shaped the approach Hamrah brings to universities today.</p><a class="more" href="about.html">Meet Atiyeh</a></div></section>'''),
- dict(slug="who-we-help", label="Who we help", nav="Who we help", title="Who we help | Hamrah Partners",
-  desc="Education and career development, leadership and organizational development, and individual coaching.",
+ dict(slug="who-we-help", label="Who we help", nav="Who we help", title="Career readiness programs for universities | Hamrah Partners",
+  desc="Career readiness coaching for university career centers, graduate and technology programs, bootcamps and institutes, and for students and recent graduates.",
   h1="Universities, organizations and people.", lead="Each one has its own pace and goals. We start from yours.",
   main=f'''<section class="wrap block pillars">
     <div class="split"><div><h2>Education and career development</h2><p class="role">Starting with our 90-day program</p></div><div><p>Helping universities prepare students for a changing world of work.</p><ul><li>Career readiness programs</li><li>Leadership development for students</li><li>Coaching and mentorship programs</li><li>Future of work and AI readiness</li></ul><a class="more" href="how-it-works.html">See the 90-day program</a></div></div>
@@ -46,8 +46,8 @@ PAGES = [
     <article><div class="panel">{art("university")}</div><div><h2>University career centers</h2><p>Your advisors know their students well, but there are only so many hours in a week. We add coaching time beside them, so students arrive ready to use what you offer.</p><ul><li>Works alongside your advisors, not in place of them</li><li>One-to-one time for students who need it</li><li>Planned around your academic calendar</li></ul></div></article>
     <article><div class="panel">{art("institute")}</div><div><h2>Bootcamps and institutes</h2><p>Your students may be moving fast, changing fields or starting over in a new place. We shape the same program around who they are and what you want for them.</p><ul><li>Support that continues into the job search</li><li>Can start small, with one group</li><li>Adjusted with you as we learn</li></ul></div></article>
   </section>'''),
- dict(slug="how-it-works", label="How it works", nav="How it works", title="How it works | Hamrah Partners",
-  desc="How a Hamrah coaching program runs: plan, coach and review.",
+ dict(slug="how-it-works", label="How it works", nav="How it works", title="90-day career coaching program for students | Hamrah Partners",
+  desc="Ten coaching sessions over 90 days: six on confidence, U.S. workplace culture and direction, then four on resumes, LinkedIn and the job search.",
   h1="Plan, coach, review.", lead="Three simple steps, taken together with your team.",
   main=f'''<section class="wrap block"><ol class="steps long">
       <li><div><h2>Plan</h2><p>We meet with your team to learn who your students are, where they get stuck and what success would look like. Together we choose the group, the dates and the goals.</p></div></li>
@@ -61,8 +61,8 @@ PAGES = [
       <div class="phase"><p class="role">First six weeks, one session a week</p><h3>Know yourself</h3><ul><li>Strengths, hopes and professional identity</li><li>The beliefs that hold a student back</li><li>Confidence, and saying what you bring</li><li>U.S. workplace culture, especially for international students</li><li>A clear direction and goals</li></ul></div>
       <div class="phase"><p class="role">Then four more sessions</p><h3>Take it to the job market</h3><ul><li>Resume and LinkedIn profile</li><li>Personal brand and online presence</li><li>A focused job search plan</li><li>Alumni, relationships and referrals</li><li>Choosing a few useful tools, including AI</li><li>A simple way to track applications</li></ul></div>
     </div><p class="after">Students reflect and practice between sessions, so they come ready to take part.</p></section>'''),
- dict(slug="about", label="About", nav="About", title="About | Hamrah Partners",
-  desc="The vision, mission and philosophy of Hamrah Partners, and the person behind it.",
+ dict(slug="about", label="About", nav="About", title="Atiyeh Keshavarz, founder and coach | Hamrah Partners",
+  desc="Meet Atiyeh Keshavarz, the coach and technology professional who founded Hamrah Partners, and read about our vision, mission and philosophy.",
   h1="Someone beside you.", lead="Hamrah means companion: someone who walks the path with you. That is how we think about coaching.",
   main=f'''<section class="wrap block split bio"><div class="portrait"><img class="photo" src="img/atiyeh.jpg" alt="Atiyeh Keshavarz, smiling" width="800" height="1000"><p>Before Hamrah, Atiyeh worked with Carnegie Mellon University students as a career consultant, July to December 2026.</p></div>
     <div><h2>Atiyeh Keshavarz</h2><p class="role">Founder &amp; Managing Partner, HAMRAH Partners</p><p>Atiyeh Keshavarz is a technology and strategy professional, career development advocate, and coach passionate about helping individuals and organizations navigate change, unlock potential, and build meaningful futures.</p><p>With experience spanning technology, enterprise operations, cross-functional program leadership, and higher education, Atiyeh brings a unique perspective at the intersection of people, technology, and organizational transformation.</p><p>Having worked in the technology industry and contributed to career development initiatives in higher education, she understands the evolving challenges facing today’s workforce, educational institutions, and organizations.</p><p>Her approach combines strategic thinking, human-centered leadership, and a deep belief in the power of continuous learning and development.</p><p>Through HAMRAH Partners, Atiyeh aims to bridge the gap between education and industry, connect people with opportunities, and help organizations and individuals thrive in an increasingly complex and technology-driven world.</p><p class="first">She believes meaningful progress happens when people, purpose, and opportunity move forward together.</p></div></section>
@@ -72,8 +72,8 @@ PAGES = [
       <div class="card"><h3>Growth</h3><p>Meaningful development requires self-awareness, reflection, and intentional action.</p></div>
       <div class="card"><h3>Partnership</h3><p>Transformation happens through meaningful relationships, not one-size-fits-all solutions.</p></div>
     </div></section>'''),
- dict(slug="contact", label="Contact", nav="Talk with us", title="Contact | Hamrah Partners",
-  desc="Talk with Hamrah Partners about coaching for your students, your team or yourself.",
+ dict(slug="contact", label="Contact", nav="Talk with us", title="Contact us about career coaching | Hamrah Partners",
+  desc="Write to Hamrah Partners about coaching for your students or your team, or ask for a free 15-minute intro call for yourself.",
   h1="Let’s talk about what’s next.", lead="Write to us about your students, your team or your own next step. Email is the best way to start.",
   main=f'''<section class="wrap block split even"><div><h2>For schools and organizations</h2><p>It helps to include:</p><ul><li>Your school, program or organization</li><li>Who your students or team are, and roughly how many</li><li>What you would like to be different for them</li><li>When you hope to start</li></ul><a class="button dark" href="mailto:{MAIL}?subject=Working%20with%20Hamrah">{MAIL}</a></div>
     <div><h2>For individuals</h2><p>Ask for a free <span class="keep">15-minute</span> intro call. It helps to include:</p><ul><li>What you are studying, or when you graduated</li><li>The kind of work you hope to do</li><li>What feels hardest right now</li><li>A few times that suit you</li></ul><a class="button dark" href="mailto:{MAIL}?subject=Free%20intro%20call">{MAIL}</a></div></section>
@@ -109,6 +109,17 @@ def body(p):
 </main>
 {FOOT}'''
 def url(s): return "https://hamrahpartners.com/" + ("" if s=="index" else s+".html")
+# Business details for search engines. State only what the pages themselves say.
+ROOT = url("index")
+FOUNDER = {"@type": "Person", "@id": url("about")+"#atiyeh", "name": "Atiyeh Keshavarz", "jobTitle": "Founder & Managing Partner", "url": url("about"), "image": ROOT+"img/atiyeh.jpg", "worksFor": {"@id": ROOT+"#organization"}}
+ORG = {"@type": "Organization", "@id": ROOT+"#organization", "name": "Hamrah Partners", "url": ROOT, "logo": ROOT+"apple-touch-icon.png", "email": MAIL, "description": PAGES[0]["desc"], "founder": {"@id": FOUNDER["@id"]}}
+DATA = {
+ "index": [{"@type": "WebSite", "@id": ROOT+"#website", "name": "Hamrah Partners", "alternateName": "Hamrah", "url": ROOT, "publisher": {"@id": ORG["@id"]}}, ORG, FOUNDER],
+ "about": [{"@type": "ProfilePage", "url": url("about"), "mainEntity": {"@id": FOUNDER["@id"]}}, FOUNDER, ORG],
+}
+def data(s):
+    if s not in DATA: return ""
+    return '<script type="application/ld+json">'+json.dumps({"@context": "https://schema.org", "@graph": DATA[s]}, ensure_ascii=False)+"</script>\n"
 for p in PAGES:
     share = p["h1"]
     (SITE/f'{p["slug"]}.html').write_text(f'''<!DOCTYPE html>
@@ -133,7 +144,7 @@ for p in PAGES:
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
-</head>
+{data(p["slug"])}</head>
 <body>
 {body(p)}
 </body>
