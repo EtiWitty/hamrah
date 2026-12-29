@@ -34,7 +34,7 @@ h3,.first{font:500 27px/1.25 var(--serif);letter-spacing:-.02em}
 .open::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(58,15,46,.78),rgba(58,15,46,.6) 70px,rgba(58,15,46,0) 210px)}
 .open :focus-visible,.contact :focus-visible{outline-color:#fff}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px 32px;padding-block:22px}
-.top nav{display:flex;align-items:center;gap:30px}
+.top nav.wide{display:flex;align-items:center;gap:26px}
 .link{padding-block:10px;white-space:nowrap;color:inherit;font-size:16px;font-weight:600;text-decoration:none}
 .link:hover{text-decoration:underline;text-underline-offset:5px}
 
@@ -80,16 +80,13 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
   .contact .ribbons{left:auto;right:0;width:1100px}
 }
 @media(max-width:860px){
-  .top nav{gap:20px}
   .top .logo{width:190px}
   .three{gap:26px}
   
 }
 @media(max-width:640px){
-  .link{display:none}
   .top{padding-block:16px}
   .top .logo{width:160px}
-  .top .button{padding-inline:16px}
   .three{grid-template-columns:minmax(0,1fr)}
   .three{gap:32px}
   .contact .wrap{padding-bottom:220px}
