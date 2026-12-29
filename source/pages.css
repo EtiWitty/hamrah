@@ -84,3 +84,10 @@ footer nav a:hover{text-decoration:underline}
 .sources li{padding:6px 0 6px 6px;font-size:16px;line-height:1.55;scroll-margin-top:24px}
 .sources li a,main ul li a{color:var(--accent);text-underline-offset:4px}
 @media(min-width:1140px){footer nav{display:grid;grid-template-columns:repeat(3,auto);gap:0 32px}}
+.shifts{margin-top:40px}
+.shifts .split:first-child{padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.shifts .role{margin-top:28px}
+.shifts .ask{margin-top:4px;color:var(--ink)}
+.split .fact,.split.proof .fact{margin-top:20px;color:var(--ink)}
+.split.proof .fact+p:not(.fact){margin-top:20px}
+.split.how-help{padding-top:0;padding-bottom:0}
