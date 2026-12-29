@@ -75,3 +75,12 @@ footer nav a:hover{text-decoration:underline}
 .pillars .more{margin-top:24px}
 @media(max-width:640px){.pillars ul{grid-template-columns:minmax(0,1fr)}.pillars .split{gap:16px}}
 @media(min-width:1140px){.tagline{max-width:15.5em}}
+.fact{padding:20px 24px;border-radius:var(--round);background:var(--band)}
+.steps.long .fact{margin-top:24px;color:var(--ink)}
+.steps.long .fact+.fact{margin-top:14px}
+.fact strong{margin-right:4px;font:500 27px/1 var(--serif);letter-spacing:-.02em;color:var(--accent)}
+.fact a{white-space:nowrap;font-size:16px;color:inherit;text-underline-offset:4px}
+.sources ol{margin-top:20px;padding-left:22px}
+.sources li{padding:6px 0 6px 6px;font-size:16px;line-height:1.55;scroll-margin-top:24px}
+.sources li a,main ul li a{color:var(--accent);text-underline-offset:4px}
+@media(min-width:1140px){footer nav{display:grid;grid-template-columns:repeat(3,auto);gap:0 32px}}
